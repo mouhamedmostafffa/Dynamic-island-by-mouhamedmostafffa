@@ -12,6 +12,10 @@ jobs:
           distribution: temurin
           java-version: '17'
       - uses: android-actions/setup-android@v3
+        with:
+          # The default package list includes the obsolete "tools" package,
+          # which the current sdkmanager no longer has (the cause of the failure).
+          packages: 'platform-tools platforms;android-34 build-tools;34.0.0'
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
@@ -21,3 +25,4 @@ jobs:
         with:
           name: DynamicIsland-APK
           path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
