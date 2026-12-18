@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Dynamic Island</string>
+    <string name="accessibility_description">يرسم الجزيرة الديناميكية فوق الشاشة ويحافظ على بقائها شغالة. التطبيق لا يقرأ محتوى الشاشة.</string>
+    <string name="notification_listener_label">Dynamic Island - الإشعارات والميديا</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.DynamicIsland" parent="android:Theme.Material.NoActionBar" />
+    <style name="Theme.IslandDialog" parent="android:Theme.Material.Dialog">
+        <item name="android:windowMinWidthMajor">90%</item>
+        <item name="android:windowMinWidthMinor">90%</item>
+    </style>
+</resources>
